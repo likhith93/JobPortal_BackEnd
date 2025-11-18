@@ -1,0 +1,270 @@
+🧑‍💼 1. Job Seeker Operations (Candidate)
+✅ 1.1 Authentication & Profile
+
+Register account
+
+Login / logout
+
+Update personal profile
+
+Upload resume (PDF)
+
+Upload cover letter
+
+Add skills, experience, education
+
+🔍 1.2 Job Search
+
+Search jobs by keyword
+
+Filter jobs by:
+
+Location
+
+Salary range
+
+Job type (full-time, part-time…)
+
+Experience level
+
+Date posted
+
+Company
+
+Sort jobs (newest, highest salary, relevance)
+
+📄 1.3 Job View
+
+For each job:
+
+View job description
+
+View required skills
+
+View company details
+
+View salary & job type
+
+View applied status (applied or not)
+
+📝 1.4 Apply to Jobs
+
+Click "Apply"
+
+Automatically attach resume / cover letter
+
+Add custom message
+
+Track application status
+
+Withdraw an application if needed
+
+🧾 1.5 Application Tracking
+
+User sees:
+
+List of applied jobs
+
+Application statuses:
+
+Applied
+
+Viewed by Employer
+
+Shortlisted
+
+Rejected
+
+Hired
+
+Get notifications when status changes
+
+💬 1.6 Communication
+
+Optional but common:
+
+Messaging with employers
+
+Interview scheduling
+
+Notifications for updates
+
+🏢 2. Employer Operations
+🧑‍💻 2.1 Authentication & Company Profile
+
+Register company
+
+Add company details:
+
+Name
+
+Logo
+
+Description
+
+HQ location
+
+Website
+
+Add employer team members (multi-user access)
+
+📢 2.2 Post Jobs
+
+Employer can:
+
+Create a new job posting
+
+Add job description
+
+Add required skills
+
+Set salary range
+
+Set experience level
+
+Set job location
+
+Set expiry date for job posting
+
+✏️ 2.3 Manage Job Posts
+
+Edit job details
+
+Close job posting
+
+Delete job
+
+Extend job posting expiry
+
+Duplicate job (common feature)
+
+📥 2.4 Manage Applications
+
+For each job:
+
+View list of applicants
+
+View applicant resume
+
+View applicant profile
+
+Search applicants by skill
+
+Filter applicants (experience, skill, education)
+
+Download resume
+
+Shortlist, reject, or hire candidates
+
+💬 2.5 Communication with Applicants
+
+Send messages
+
+Schedule interviews
+
+Notify candidate about status changes
+
+Request more documents
+
+📊 2.6 Analytics for Employer
+
+Application count per job
+
+Number of views per job
+
+Profile match percentage (optional)
+
+Applicant skill match analytics
+
+🛠️ 3. Admin Operations
+🧿 3.1 User Management
+
+View all users (job seekers)
+
+Search users
+
+Remove/block users
+
+Verify identity if required
+
+🏭 3.2 Employer Management
+
+Approve employer account (optional)
+
+View posted jobs
+
+Remove inappropriate jobs
+
+Block employers abusing platform
+
+📜 3.3 Job Management
+
+Remove fraudulent job posts
+
+Approve or reject job posts (optional workflow)
+
+Monitor expired jobs
+
+🚨 3.4 Handle Reports/Abuse
+
+Handle user complaints
+
+Remove inappropriate profiles/resumes
+
+Flag spam accounts
+
+Handle fake job postings
+
+📊 3.5 Dashboard
+
+Total users
+
+Total job posts
+
+Active employers
+
+Applications count
+
+Trends and analytics
+
+Revenue reports (if it's a paid portal)
+
+🔗 4. Platform-Wide Operations (System Operations)
+🏃 4.1 Background Jobs
+
+Remove or archive expired job posts
+
+Send scheduled job alerts
+
+Notify candidates about status updates
+
+Refresh search indexes (if using ElasticSearch)
+
+📩 4.2 Email / Notification Service
+
+Job applied confirmation
+
+Shortlisted / rejected emails
+
+Interview emails
+
+Job expiry emails to employers
+
+Weekly job digest for job seekers
+
+🔒 4.3 Security
+
+JWT/Cookie login
+
+Role-based access control (User / Employer / Admin)
+
+File upload safety (resume scanning)
+
+Rate limiting (to prevent spam)
+
+⭐ Want me to break this into:
+
+✔ Database design (full ER diagram)
+✔ API endpoints for each operation
+✔ React pages/components structure
+✔ Spring Boot layers (Controller → Service → Repo)
